@@ -1,0 +1,17 @@
+<template>
+    
+    <div class="container">
+        <div class="photo">
+            <img class="profile-photo" src={myImageUrl} alt="Profile photo" />
+        </div>
+        <div class="info" >
+                <h2><button class="slds-button {aboutClass}" aria-current={ariaCurrentAbout} onclick={handleAbout} >About</button></h2>
+                <h2><button class="slds-button {experienceClass}" aria-current={ariaCurrentExperience} onclick={handleExperience}>Experience</button></h2>
+                <h2><button class="slds-button {projectsClass}" aria-current={ariaCurrentProjects} onclick={handleProjects}>Projects</button></h2>
+                <h2><button class="slds-button {skillsClass}" aria-current={ariaCurrentSkills} onclick={handleSkills}>Skills</button></h2>
+                <h2><button class="slds-button {educationClass}" aria-current={ariaCurrentEducation} onclick={handleEducation}>Education</button></h2>
+                <h2><button class="slds-button {otherClass}" aria-current={ariaCurrentOther} onclick={handleOther}>Other</button></h2>
+        </div>
+    </div>
+    
+</template>

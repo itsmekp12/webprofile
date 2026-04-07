@@ -1,0 +1,77 @@
+.resume-education {
+    background-color: white;
+    padding: 2rem;
+    padding-left: 50px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Add SLDS styling for education content 
+.resume-education h2 {
+    font-size: 1.5rem;
+    color: #000;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}*/
+.resume-education h3 {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+.resume-education h4 {
+    font-size: 1rem;
+    color: #777;
+    margin-bottom: 0.5rem;
+}
+.resume-education ul {
+    margin-top: 0.5rem;
+    padding-left: 1.5rem;
+}
+.resume-education li {
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+.header {
+    font-size: 3.5rem;
+    color: rgb(174, 99, 14);
+    text-align: center;
+    font-weight: bold;
+}
+
+.resume-education h2 {
+  font-size: 30px;
+  margin-top: 0;
+  font-weight: bold;
+  color: rgb(174, 99, 14);
+}
+
+.resume-education h3 {
+  font-size: 18px;
+  margin-top: 0;
+  font-weight: bold;
+  color: #000;
+}
+
+.resume-education h4 {
+  font-size: 16px;
+  margin-top: 0;
+  font-weight: bold;
+  color: #000;
+}
+
+.resume-education ul {
+  list-style-type: none;
+  padding-left: 1rem;
+  margin-top: 1rem;
+}
+
+.resume-education li {
+  margin-bottom: 1rem;
+  color: #666;
+}
+
+.resume-education li:before {
+  content: "•";
+  margin-right: 1rem;
+  color: #999;
+}

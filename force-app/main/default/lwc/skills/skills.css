@@ -1,0 +1,33 @@
+.resume-skills {
+  font-family: sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+  padding-left: 50px;
+}
+
+.resume-skills h1 {
+	font-size: 3.5rem;
+    color: rgb(174, 99, 14);
+    text-align: center;
+    font-weight: bold;
+}
+
+.resume-skills h2 {
+  font-size: 30px;
+  margin-top: 0;
+  font-weight: bold;
+  color: rgb(174, 99, 14);
+}
+
+.resume-skills h3 {
+  font-size: 18px;
+  margin-top: 0;
+  font-weight: bold;
+  color: #000;
+}
+.resume-skills h4 {
+    font-size: 1rem;
+    color: #777;
+    margin-bottom: 0.5rem;
+}

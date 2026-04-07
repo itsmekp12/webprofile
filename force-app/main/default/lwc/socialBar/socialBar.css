@@ -1,0 +1,54 @@
+.social-bar {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+.social-bar__container {
+    max-width: 100%;
+}
+
+.social-bar__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s ease;
+}
+
+.social-bar__link:hover {
+    opacity: 0.8;
+}
+
+.social-logo {
+    height: 3rem;
+    width: auto;
+    transition: transform 0.2s ease;
+}
+
+.social-logo:hover {
+    transform: scale(1.1);
+}
+
+.social-logo--large {
+    height: 3.5rem;
+}
+
+/* Responsive design for social bar */
+@media (max-width: 768px) {
+    .social-bar {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin: 1rem 0;
+    }
+    
+    .social-logo {
+        height: 2.5rem;
+    }
+    
+    .social-logo--large {
+        height: 3rem;
+    }
+}

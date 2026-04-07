@@ -1,0 +1,42 @@
+.slds-grid{
+	background-color :white;
+    height: 100vh;
+
+
+
+/* Moved from inline styles in resume.html */
+.scrollable-tall {
+    height: 50rem;
+}
+/* Ensure social bar is properly spaced in resume container */
+.resume-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Add consistent spacing for social bar in resume container */
+.social-bar-wrapper {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* Fixed sidebar and scrollable content */
+.sidebar-fixed {
+    position: fixed;
+    height: 100vh;
+    overflow-y: auto;
+    z-index: 10;
+}
+.content-scrollable {
+    margin-left: 25%; /* 1/4 of the grid */
+    height: 100vh;
+    overflow-y: auto;
+}
+/* Responsive viewport panel */
+.viewport-panel {
+    min-height: calc(100vh - 100px); /* Account for header/footer space */
+    overflow: auto;
+    height: 100%;
+}
+}

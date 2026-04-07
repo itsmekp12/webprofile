@@ -1,0 +1,36 @@
+.container {
+    background-color: orange;
+    color: white;
+    font-family: sans-serif;
+    height: 100%;
+}
+
+.photo img {
+    border-radius: 50%;
+    position:center;
+}
+.info {
+    text-align:center;
+    font-size: 1.75rem !important;
+}
+.slds-button {
+    font-size: 1.75rem;
+}
+
+/* Moved from inline styles in sideBar.html */
+.profile-photo {
+    max-width: 100%;
+    max-height: 50%;
+    display: block;
+}
+
+/* Active state styling */
+.sidebar-tab.is-active {
+    font-weight: 700;
+    border-left: 4px solid var(--lwc-colorBrand, rgb(1,118,211));
+    padding-left: .5rem;
+}
+.sidebar-tab:focus {
+    outline: 2px solid var(--lwc-colorBorderBrand, rgb(1,118,211));
+    outline-offset: 2px;
+}

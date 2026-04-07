@@ -1,0 +1,73 @@
+.container {
+    background-color:  white;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    padding-left: 50px;
+}
+
+.header {
+    font-size: 4.5rem;
+    color: rgb(174, 99, 14);
+    text-align: center;
+    font-weight: bold;
+}
+.header3 {
+    color: gray;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.intro {
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 2rem;
+    font-weight: bold;
+    color: slategray;
+}
+
+.links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.links li {
+    margin: 0 1rem;
+}
+
+.social-icons {
+    padding-left: 220px;
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+        max-height: 17%;
+}
+
+.social-icons a {
+    margin: 0 1rem;
+}
+
+/* Moved from inline styles in about.html */
+.social-logo {
+    max-height: 17%;
+}
+.social-logo--large {
+    block-size: 144px;
+}
+
+/* Responsive image sizing */
+.social-logo {
+    height: 13.5rem;
+    width: auto;
+}
+.social-logo--large {
+    height: 3rem;
+}
+.slds-gutters {
+    margin-right: -.75rem;
+    margin-left: 11.25rem;
+    margin-top: 1.5rem;
+}

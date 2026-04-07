@@ -1,0 +1,27 @@
+<template>
+    <div class="slds-grid slds-wrap">
+        <div class="slds-col slds-size_1-of-4">
+            <span><c-side-bar ontabchange={tabchangehandle} selectedtab={selectedTab}></c-side-bar></span>
+        </div>
+        <div class="slds-col slds-size_3-of-4">
+            <template if:true={isAbout}>
+                <c-about></c-about>
+            </template>
+            <template if:true={isExperience}>
+                <c-experience></c-experience>
+            </template>
+            <template if:true={isProjects}>
+                <c-projects></c-projects>
+            </template>
+            <template if:true={isSkills}>
+                <c-skills></c-skills>
+            </template>
+            <template if:true={isEducation}>
+                <c-education></c-education>
+            </template>
+            <template if:true={isOther}>
+                <c-other></c-other>
+            </template>
+        </div>
+    </div>
+</template>
